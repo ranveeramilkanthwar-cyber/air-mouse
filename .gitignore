@@ -1,0 +1,18 @@
+# Python & virtual environments
+.venv/
+.venv_bench/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime & local cache files
+*.pid
+*.lnk
+camera_cache.json
+models/.ov_cache/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
